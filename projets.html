@@ -138,6 +138,7 @@ const PROJECTS = [
     resume:
       "Projet réalisé en binôme avec Youri Figuié : nous avons conçu une carte fille afin d'adapter la tension en sortie du capteur PT100 à un signal compréhensible par un micro-contrôleur. Nous avons ensuite affiché cette température sur les LED de la carte Jipada.",
     tools: ["KiCad", "CubeIDE", "Poste à souder", "Multimètre", "Oscilloscope", "Notion"],
+    competences: ["Produire une analyse fonctionnelle d’un système simple", " Réaliser un prototype pour des solutions techniques matériel et/ou logiciel", "Rédiger un dossier de fabrication à partir d'un dossier de conception"],
   },
   // ---- Projet 4 : Commande de malaxeur
   {
@@ -146,6 +147,7 @@ const PROJECTS = [
     resume:
       "L'objectif de ce projet a été de réaliser une interface de commande sous Control Expert pour contrôler la vitesse, le sens de rotation du malaxeur et sa position d'arrêt. De plus, elle devait afficher la température.\n\nRéalisé en binôme avec Youri Figuié.",
     tools: ["Control Expert"],
+    competences: [ "Produire une analyse fonctionnelle d’un système simple", " Réaliser un prototype pour des solutions techniques matériel et/ou logiciel"],
   },
   // ---- Projet 5 : Transmission d'un mot de 4 bits
   {
@@ -154,6 +156,7 @@ const PROJECTS = [
     resume:
       "L'objectif de ce projet était de réaliser un système capable de corriger des erreurs de transmission sur un signal de 4 bits.\n\nNous avons d'abord réalisé une interface sur une carte Altera DE10-Lite, simulant la transmission de données (le signal réglé par 4 interrupteurs puis affiché sur 4 LED).\n\nEnsuite, nous avons réalisé un système simulant une erreur de transmission en inversant un bit (le bit inversé étant indiqué par 4 autres interrupteurs).\n\nEnfin, nous avons réalisé un système capable de corriger l'erreur de transmission grâce au code de Hamming.",
     tools: ["Quartus", "LibreOffice", "Altera DE10-Lite"],
+    competences: ["Produire une analyse fonctionnelle d’un système simple", " Réaliser un prototype pour des solutions techniques matériel et/ou logiciel", "Rédiger un dossier de fabrication à partir d'un dossier de conception"],
   },
   // ---- Projet 6 : Robot suiveur de ligne
   {
@@ -162,6 +165,7 @@ const PROJECTS = [
     resume:
       "L'objectif était de concevoir un système capable de piloter deux moteurs à partir de l'information de deux capteurs de lumière, en version analogique puis en version numérique.\n\nCe projet regroupe deux versions de la commande du robot suiveur de ligne.\n\nCommande analogique : nous avons dû concevoir un système capable de piloter deux moteurs, avec l'information sortie de deux capteurs de lumière. Nous avons testé individuellement chaque partie du système pour enfin l'implémenter sur une carte, en respectant des dimensions et règles de routage précises.\n\nCommande numérique : nous avons dû créer un programme implémenté sur une carte Nucleo qui permet de traiter l'information sortie des capteurs afin de commander les deux moteurs (avec des systèmes de DAC et ADC).\n\nPour ces deux projets, j'ai travaillé en binôme avec Youri Figuié.",
     tools: ["Oscilloscope", "Multimètre", "Poste à souder", "KiCad", "CubeIDE", "Notion", "GitHub"],
+    competences: ["Produire une analyse fonctionnelle d’un système simple", " Réaliser un prototype pour des solutions techniques matériel et/ou logiciel", "Rédiger un dossier de fabrication à partir d'un dossier de conception"],
   },
   // ---- Projet 7 : Tracker
   {
@@ -170,6 +174,7 @@ const PROJECTS = [
     resume:
       "L'objectif de ce projet était d'analyser un système de tracker de lumière, d'écrire un programme pour le piloter, pour finalement restituer notre travail sous forme de présentation orale.\n\nJ'ai réalisé ce projet dans un groupe de 5 étudiants : Gabin Lochard, Luis Causse, Youri Figuié, Sélian Suchon et moi-même.",
     tools: ["LibreOffice", "Draw.io", "Notion", "GitHub", "CubeIDE", "Multimètre"],
+    competences: ["Réaliser un prototype pour des solutions techniques matériel et/ou logiciel"],
   },
   // ---- Projet 8 : Testeur de batterie
   {
@@ -178,6 +183,7 @@ const PROJECTS = [
     resume:
       "Nous avons dû réaliser une carte qui, lorsque branchée sur une batterie, indique son niveau de charge (total, intermédiaire ou bas) selon des seuils prédéfinis, avec le niveau intermédiaire réglable grâce à un potentiomètre.\n\nJ'ai réalisé ce projet avec Youri Figuié.",
     tools: ["KiCad", "Multimètre", "Poste à souder"],
+    competences: [],
   },
   // ---- Projet 9 : Soudage carte Jipada
   {
@@ -186,6 +192,7 @@ const PROJECTS = [
     resume:
       "Ce projet fut le premier projet réalisé en GEII, et consistait à vérifier et assembler une carte d'interface entre des cartes filles et un micro-contrôleur.\n\nLa carte est une carte d'interface entre des cartes filles et un micro-contrôleur ; elle permet aussi l'affichage d'informations grâce aux LED, et des réglages grâce aux interrupteurs et aux potentiomètres. Nous avons dû vérifier la continuité des pistes avec un multimètre, puis souder les composants, et enfin vérifier le fonctionnement des LED et des potentiomètres.\n\nBien qu'un projet simple, nous avons dû utiliser cette carte à de nombreuses reprises, notamment pour le projet de capteur de température.\n\nJ'ai réalisé ce projet avec Youri Figuié.",
     tools: ["Multimètre", "Poste à souder"],
+    competences: [],
   },
   // ---- Projet 10 : Dé électronique
   {
@@ -194,6 +201,7 @@ const PROJECTS = [
     resume:
       "Analyse du fonctionnement d'une carte de dé électronique, puis réparation d'une carte défectueuse similaire.",
     tools: ["Multimètre", "Oscilloscope"],
+    competences: [],
   },
   // ---- Projet 11 : Transmission infra-rouge
   {
@@ -202,6 +210,7 @@ const PROJECTS = [
     resume:
       "Nous avons méthodiquement observé que chaque signal était celui attendu. Puis, une fois la panne localisée, nous avons changé le composant : dans notre cas, c'était la LED infrarouge qui était défectueuse.",
     tools: ["Oscilloscope", "Multimètre"],
+    competences: [],
   },
   // ---- Projet 12 : Installation électrique d'une habitation
   {
@@ -215,6 +224,7 @@ const PROJECTS = [
     resume:
       "J'ai dû réaliser une analyse du câblage électrique de mon habitation. À partir de cette analyse, j'ai vérifié la conformité de mon habitation à la norme NFC 15-100 et fait un rapport.",
     tools: ["QElectrotech"],
+    competences: [],
   },
 ];
 // =====================================================================
